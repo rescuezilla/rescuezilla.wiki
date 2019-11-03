@@ -1,5 +1,3 @@
-# Rescuezilla Project Roadmap
-
 ## Project Goals
 
 Primary goal: Be a graphical, drop-in replacement to Clonezilla.
