@@ -2,7 +2,9 @@
 
 **Primary goal**: Be a graphical, drop-in replacement to Clonezilla.
 
-**Secondary goal**: Be the best, easiest-to-use system rescue disk
+**Secondary goal**: Be the best, easiest-to-use system rescue disk ever made
+
+## Pathway
 
 These goals will only be achieved by developing and maintaining high-quality graphical front-ends to powerful system recovery tools, like partclone, testdisk and extundelete. All tools developed by Rescuezilla will be available from the package managers of regular Linux distributions.
 
