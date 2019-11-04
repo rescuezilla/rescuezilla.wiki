@@ -1,1 +1,1 @@
-Welcome to the rescuezilla wiki!
+[Rescuezilla Project Roadmap](https://github.com/rescuezilla/rescuezilla/wiki/Rescuezilla-Project-Roadmap)
