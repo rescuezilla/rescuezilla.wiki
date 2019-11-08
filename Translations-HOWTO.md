@@ -18,7 +18,7 @@ The main Rescuezilla program is build using a Perl script and Glade GTK+ toolkit
 
 ## Translations for users who are developers
 
-The merged branches 'german.translation.by.chcatzsf' and 'french.translation.by.louvetch' are a good examples for how to structure your commits:
+The merged branches 'german.translation.by.chcatzsf' and 'french.translation.by.louvetch' are a good example of how to structure your commits:
 
 1. Add new locale to `src/livecd/chroot/etc/locale.nopurge`
 1. Add keymap and localized boot menu in `src/livecd/image/isolinux/isolinux.cfg`
