@@ -2,4 +2,4 @@
 
 [Translations HOWTO](https://github.com/rescuezilla/rescuezilla/wiki/Translations-HOWTO)
 
-[Rescuezilla Limitations](hhttps://github.com/rescuezilla/rescuezilla/wiki/Rescuezilla-Limitations)
+[Limitations](https://github.com/rescuezilla/rescuezilla/wiki/Rescuezilla-Limitations)
