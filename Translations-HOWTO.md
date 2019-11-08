@@ -1,4 +1,4 @@
-Please note: Rescuezilla is being active developed and is _not_ accepting any additional translations at this stage.
+Please note: Rescuezilla is being active developed and is **not** accepting any additional translations at this stage.
 
 ## Introduction
 
