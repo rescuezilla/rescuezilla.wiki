@@ -23,14 +23,14 @@ The merged branches 'german.translation.by.chcatzsf' and 'french.translation.by.
 1. Add new locale to `src/livecd/chroot/etc/locale.nopurge`
 1. Add keymap and localized boot menu in `src/livecd/image/isolinux/isolinux.cfg`
 1. Add GNOME language pack (for GParted translation) in `chroot.steps.part.1.sh`
-1. Generate empty translation templates for rescuezilla, drive-reset and graphical-shutdown (see below)
-1. Populate translations for those files
-1. Test syntax of the *.ko files using `msgfmt` (see build script)
+1. Generate templates for rescuezilla, drive-reset and graphical-shutdown using xgettext (see below)
+1. Fill in the templates with your translations
+1. Test the *.ko file syntax using `msgfmt` (see build script)
 1. [Build ISO image](https://github.com/rescuezilla/rescuezilla/blob/master/docs/build_instructions/BUILD.ISO.IMAGE.md)
 1. Debug any syntax errors preventing /usr/local/sbin/rescuezilla from starting
 1. Once satisfied open a new pull request
 
-## Generate template translations using xgettext
+## Generate empty translation template using xgettext
 
 Generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK Glade files for string literals matching certain keywords
 
