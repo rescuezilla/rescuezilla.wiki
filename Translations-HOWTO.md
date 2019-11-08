@@ -37,10 +37,10 @@ Generates (unpopulated) *.ko and *.po translation files using xgettext to parse 
 ```
 xgettext --no-location --language=Glade \
 --output=./src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko \
-./src/livecd/chroot/usr/share/rescuezilla/rescuezilla.glade    
+./src/livecd/chroot/usr/share/rescuezilla/rescuezilla.glade
 
 xgettext --no-location --keyword --keyword="loc" --language=Perl \
 --output=src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po \
-src/livecd/chroot/sbin/rescuezilla
+src/livecd/chroot/usr/local/sbin/rescuezilla
 ```
 Maketext is used for the Perl script to load text-based *.po files (from `/usr/share/rescuezilla/translations-rescuezilla/de.po`), and gettext is used by Glade to load binary *.mo files from (`src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.mo`). These binary *.mo format files are converted from a text format by the build script using the `msgfmt` utility.
