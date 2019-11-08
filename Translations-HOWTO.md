@@ -32,7 +32,7 @@ The merged branches 'german.translation.by.chcatzsf' and 'french.translation.by.
 
 ## Generate empty translation template using xgettext
 
-Generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK Glade files for string literals matching certain keywords
+Generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK Glade files for string literals matching certain keywords.
 
 ```
 xgettext --no-location --language=Glade \
@@ -43,4 +43,4 @@ xgettext --no-location --keyword --keyword="loc" --language=Perl \
 --output=src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po \
 src/livecd/chroot/usr/local/sbin/rescuezilla
 ```
-Maketext is used for the Perl script to load text-based *.po files (from `/usr/share/rescuezilla/translations-rescuezilla/de.po`), and gettext is used by Glade to load binary *.mo files from (`src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.mo`). These binary *.mo format files are converted from a text format by the build script using the `msgfmt` utility.
+Maketext is used by the Perl script to load text-based *.po files (from `/usr/share/rescuezilla/translations-rescuezilla/de.po`), and gettext is used by Glade to load binary *.mo files from (`src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.mo`). These binary *.mo format files are converted from a text format by the build script using the `msgfmt` utility.
