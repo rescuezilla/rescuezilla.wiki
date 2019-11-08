@@ -4,7 +4,7 @@ Please consider becoming a [Patreon](https://www.patreon.com/rescuezilla) to hel
 
 * Backing up partitions to a larger drive does not automatically resize the partitions (to be fixed with [#4](https://github.com/rescuezilla/rescuezilla/issues/4))
 
-* Backing up to a drive smaller than the original (where sufficient free space) does not automatically resize the partitions (to be fixed with #4)
+* Backing up to a drive smaller than the original (where sufficient free space) does not automatically resize the partitions (to be fixed with [#4](https://github.com/rescuezilla/rescuezilla/issues/4))
 
 * Software RAID not official supported by graphical wizard
 
