@@ -1,0 +1,42 @@
+Please note: Rescuezilla is being active developed and is _not_ accepting any additional translations at this stage.
+
+## Introduction
+
+The main Rescuezilla program is build using a Perl script and Glade GTK+ toolkit. Localization of the Perl script is handled by Maketext. Localization of the Glade files is handled by gettext.
+
+## Translations for users who are not developers
+
+1. Using the GitHub web interface, download the following files:
+** `src/livecd/image/isolinux/isolinux.cfg`
+** `src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko`
+** `src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po`
+** `src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko`
+1. Acknowledge that Rescuezilla is being active developed and is _not_ accepting any additional translations at this stage.
+1. Modify the msgstr sections with your translations while trying to maintain linebreaks (\n) etc
+1. Create a new GitHub issue and upload your translation files
+1. Wait for a developer to integrate your changes into a build
+
+## Translations for users who are developers
+
+The merged branches 'german.translation.by.chcatzsf' and 'french.translation.by.louvetch' are a good examples for how to structure your commits:
+
+1. Add new locale to `src/livecd/chroot/etc/locale.nopurge`
+1. Add keymap and localized boot menu in `src/livecd/image/isolinux/isolinux.cfg`
+1. Add GNOME language pack (for GParted translation) in `chroot.steps.part.1.sh`
+1. Generate empty translation templates for rescuezilla, drive-reset and graphical-shutdown (see below)
+1. Populate translations for those files
+1. Test syntax of the *.ko files using `msgfmt` (see build script)
+1. [Build ISO image](https://github.com/rescuezilla/rescuezilla/blob/master/docs/build_instructions/BUILD.ISO.IMAGE.md)
+1. Debug any syntax errors preventing /usr/local/sbin/rescuezilla from starting
+1. Once satisfied open a new pull request
+
+## Generate template translations using xgettext
+
+Generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK Glade files for string literals matching certain keywords
+
+```
+xgettext --no-location --language=Glade --output=./src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko ./src/livecd/chroot/usr/share/rescuezilla/rescuezilla.glade    
+
+xgettext --no-location --keyword --keyword="loc" --language=Perl --output=src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po src/livecd/chroot/sbin/rescuezilla
+```
+Maketext is used for the Perl script to load text-based *.po files (from `/usr/share/rescuezilla/translations-rescuezilla/de.po`), and gettext is used by Glade to load binary *.mo files from (`src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.mo`). These binary *.mo format files are converted from a text format by the build script using the `msgfmt` utility.
