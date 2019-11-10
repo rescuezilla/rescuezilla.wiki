@@ -12,7 +12,7 @@ The main Rescuezilla program is build using a Perl script and Glade GTK+ toolkit
   * [src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po)
   * [src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko)
 2. Acknowledge that Rescuezilla is being active developed and is _not_ accepting any additional translations at this stage.
-3. Modify the `msgstr` sections with your translations while trying to maintain linebreaks (\n) etc
+3. Modify the `msgstr` sections with your translations while trying to maintain any "\n" (linebreaks) etc
 4. Create a new GitHub issue with your translation files attached
 5. Wait for a developer to integrate your changes into a build
 
