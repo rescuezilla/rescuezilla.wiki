@@ -1,8 +1,8 @@
-Please note: Rescuezilla is being active developed and is **not** accepting any additional translations at this stage.
+Please note: Rescuezilla is being actively developed and is **not** accepting any additional translations at this stage.
 
 ## Introduction
 
-The main Rescuezilla program is build using a Perl script and Glade GTK+ toolkit. Localization of the Perl script is handled by Maketext. Localization of the Glade files is handled by gettext.
+The main Rescuezilla program is a Perl script using the Glade GTK+ toolkit. Localization of the Perl script is handled by Maketext. Localization of the Glade files is handled by gettext.
 
 ## Translations for users who are not developers
 
@@ -12,9 +12,10 @@ The main Rescuezilla program is build using a Perl script and Glade GTK+ toolkit
   * [src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po)
   * [src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko)
 2. Acknowledge that Rescuezilla is being active developed and is _not_ accepting any additional translations at this stage.
-3. Modify the `msgstr` sections with your translations while trying to maintain any "\n" (linebreaks) etc
-4. Create a new GitHub issue with your translation files attached
-5. Wait for a developer to integrate your changes into a build
+3. Replace the English text in the four 'MENU LABEL' and 'TEXT HELP' English sections of the isolinux.cfg file with your language
+4. Modify the `msgstr` sections in the other 3 files with your translations, while trying to maintain things like linebreaks ("\n") if you can
+5. Create a new GitHub issue with your translation files attached
+6. Wait for a developer to integrate your translation into a build
 
 ## Translations for users who are developers
 
