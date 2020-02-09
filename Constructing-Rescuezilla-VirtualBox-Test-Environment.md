@@ -1,6 +1,8 @@
 # Introduction
 
-This page provides instructions on how to construct a Rescuezilla test environment in VirtualBox. Conducting testing in a virtual machine environment provides a much faster feedback cycle, and provides an avenue to test against hardware that you may not have in your development machine, such as IDE hard drives.
+This page provides instructions on how to construct a Rescuezilla test environment in VirtualBox. It's mainly aimed developers who want to contribute to Rescuezilla.
+
+Conducting initial testing in a virtual machine environment means a much faster feedback cycle, and provides an avenue to test code paths against hardware that you may not have in your main development machine. Eg, it's unlikely your development machine has an IDE, SATA _and_ NVMe hard drive currently installed.
 
 # VirtualBox configuration
 
