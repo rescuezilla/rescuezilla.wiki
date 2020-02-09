@@ -5,7 +5,7 @@ This page provides instructions on how to construct a Rescuezilla test environme
 # VirtualBox configuration
 
 1. Install and launch Virtualbox
-** ```apt-get install virtualbox```
+    * ```apt-get install virtualbox```
 2. Create a new Virtual Machine
   * Give it a unique name, such as Ubuntu.Rescuezilla
     * Note: the Type and Version auto-populate which configures aspects of the machine, which may not be what is desired if trying to test Rescuezilla against an unusual environment.
