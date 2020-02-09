@@ -8,7 +8,7 @@ This page provides instructions on how to construct a Rescuezilla test environme
   1. ```apt-get install virtualbox```
 1. Create a new Virtual Machine
   1. Give it a unique name, such as Ubuntu.Rescuezilla
-  * Note: the Type and Version auto-populate which configures aspects of the machine, which may not be what is desired if trying to test Rescuezilla against an unusual environment.
+    * Note: the Type and Version auto-populate which configures aspects of the machine, which may not be what is desired if trying to test Rescuezilla against an unusual environment.
 1. Set the VM's memory size.
   * The minimum requirements of Rescuezilla is 1GB, but during development you will likely be installing packages in the non-persistent environment (which all end up on the ramdisk). So 2GB is better.
 1. Create a virtual hard disk
