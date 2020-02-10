@@ -6,25 +6,27 @@ Conducting initial testing in a virtual machine environment means a much faster 
 
 # VirtualBox configuration
 
-1. Install and launch Virtualbox
-    * ```apt-get install virtualbox```
-2. Create a new Virtual Machine
+1. Install and launch VirtualBox
+    * ```sudo apt-get install virtualbox```
+2. Add your current user to the vboxusers group, to enable optional features like USB insertion
+    * ```sudo useradd -a -G vboxusers <username>```
+3. Launch VirtualBox Create a new Virtual Machine
     * Give it a unique name, such as Ubuntu.Rescuezilla
     * Note: the Type and Version auto-populate which configures aspects of the machine, which may not be what is desired if trying to test Rescuezilla against an unusual environment.
-3. Set the VM's memory size.
+4. Set the VM's memory size.
     * The minimum requirements of Rescuezilla is 1GB, but during development you will likely be installing packages in the non-persistent environment (which all end up on the ramdisk). So 2GB is better.
-4. Create a virtual hard disk
+5. Create a virtual hard disk
     * VDI format, dynamically allocated and small (few gigabytes) is fine
     * This is your SATA drive, /dev/sda
-5. Modify your newly created VM
+6. Modify your newly created VM
     * If you use a higher resolution monitor, you may wish to boost the Video Memory under the Display submenu
     * You almost certainly want to add other Storage device controllers, such as IDE.
       * Note: For certain drive controllers such as NVMe, the VirtualBox Extension Pack must first be installed. These has certain license conditions, so make sure to read the EULA.
     * For each of these controllers, you probably want to add new hard drives.
     * To keep things tidy, you may be worth assigning them a unique capacity each because you will likely be formatting and reformatting the drives.
-6. Once you're ready to boot, start your new VM and select the Rescuezilla ISO image you want to test
-7. Once booted, format your virtual harddrives using GParted
-8. You should now be ready to test Rescuezilla
+7. Once you're ready to boot, start your new VM and select the Rescuezilla ISO image you want to test
+8. Once booted, format your virtual harddrives using GParted
+9. You should now be ready to test Rescuezilla
 
 #### Test cases
 
