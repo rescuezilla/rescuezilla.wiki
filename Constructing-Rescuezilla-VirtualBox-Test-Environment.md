@@ -28,6 +28,8 @@ Conducting initial testing in a virtual machine environment means a much faster 
 8. Once booted, format your virtual harddrives using GParted
 9. You should now be ready to test Rescuezilla
 
+Note: When you shutdown or reboot, the VM optical drive is ejected so don't forget to reselect the disk image.
+
 #### Test cases
 
 TO BE EXPANDED.
