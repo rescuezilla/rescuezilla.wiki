@@ -16,7 +16,7 @@ The following table describes the updates that were released between the officia
 
 Date       | User        | Ubuntu\* | Language    | ISO image filename               | Redo version  | Linux kernel
 ---------- | ----------- | -------- | ----------- | -------------------------------- | ------------- | ------------
-2020-XX-YY | rescuezilla | 18.04    | EN/FR/DE/ES | redobackup-livecd-1.0.5.1.iso    | 1.0.5.1       |
+2020-03-24 | rescuezilla | 18.04.4  | EN/FR/DE/ES | redobackup-livecd-1.0.5.1.iso    | 1.0.5.1       | 5.3.0.42
 2019-11-08 | rescuezilla | 18.04.3  | EN/FR/DE    | redobackup-livecd-1.0.5.iso      | 1.0.5         | 5.0.0-32
 2017-06-27 | louvetch    | 16.04.2  | English     | redobackup_upgrade_en.iso        | 1.0.4         | 4.4.0-78
 2017-03-27 | louvetch    | 16.04.1  | French      | redobackup_upgrade_fr.iso        | 1.0.5_fr      | 4.4.0-59
