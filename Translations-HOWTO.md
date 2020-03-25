@@ -1,4 +1,4 @@
-Please note: Rescuezilla is being actively developed and is **not** accepting any additional translations at this stage. Further translations slows the pace of Rescuezilla development due to even more testing configurations, and the translations are unlikely to be kept up to date as development continues along the [roadmap](https://github.com/rescuezilla/rescuezilla/wiki/Rescuezilla-Project-Roadmap).
+Please note: Rescuezilla is being actively developed and is **not** accepting any additional translations at this stage. Further translations slows the pace of Rescuezilla development due to need to test an ever large number of configurations. Also the translations are unlikely to be kept up to date as development continues along the [roadmap](https://github.com/rescuezilla/rescuezilla/wiki/Rescuezilla-Project-Roadmap).
 
 ## Introduction
 
