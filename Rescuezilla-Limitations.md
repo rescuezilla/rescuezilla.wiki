@@ -10,4 +10,6 @@ Please consider becoming a [Patreon](https://www.patreon.com/join/rescuezilla) t
 
 See [FAQ](https://rescuezilla.com/help.html) and the [GitHub issues](https://github.com/rescuezilla/rescuezilla/issues) page for other items.
 
+Rescuezilla is still useful for many end-users. It is actively developed and will eventually solve most of the limitations above.
+
 Please consider becoming a [Patreon](https://www.patreon.com/join/rescuezilla) to help fund Rescuezilla's continued development!
