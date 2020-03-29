@@ -1,6 +1,6 @@
 Please consider becoming a [Patreon](https://www.patreon.com/join/rescuezilla) to help fund Rescuezilla to improve on these limitations!
 
-* Rescuezilla only supports "imaging" (what Clonezilla calls "device-partition" mode), it does not support "cloning" (what Clonezilla calls "device-device" mode)
+* Rescuezilla only supports "imaging" (what Clonezilla calls "device-partition" mode), it does not support "cloning" (what Clonezilla calls "device-device" mode). In other words backup and restore are separate steps, with the backup file needing to be stored on a hard drive at least temporarily before it can be restored.
 * Rescuezilla v1.0.5 officially supports backing up and restoring entire disks. Individual partition backup and restore is very immature right now and is not recommended. (now captured as its own task [#46](https://github.com/rescuezilla/rescuezilla/issues/46))
 * Backing up partitions to a larger drive does not automatically resize the partitions (to be fixed with [#18](https://github.com/rescuezilla/rescuezilla/issues/18))
 * Backing up to a drive smaller than the original (where sufficient free space) does not automatically resize the partitions (to be fixed with [#4](https://github.com/rescuezilla/rescuezilla/issues/4))
