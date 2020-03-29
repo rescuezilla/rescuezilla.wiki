@@ -7,7 +7,8 @@ Please consider becoming a [Patreon](https://www.patreon.com/join/rescuezilla) t
 * Does not yet support drives without a partition table (filesystem directly on the disk). This likely applies to most software/hardware RAID setups (now captured as its own task: [#43](https://github.com/rescuezilla/rescuezilla/issues/43))
 * Software RAID not supported by graphical wizard (to be fixed by [#45](https://github.com/rescuezilla/rescuezilla/issues/45))
 * hardware RAID where multiple drives transparently appear as a single device should work without issues ONLY if the drive has a partition table
-* LUKS encrypted disks not officially supported by graphical wizard (should still work without issue via falling back to byte-for-byte backup/restore) (to be fixed by [#44](https://github.com/rescuezilla/rescuezilla/issues/44))
+* LUKS encrypted disks not officially supported by graphical wizard (should still work without issue via falling back to byte-for-byte backup/restore) (to be fixed by [#42](https://github.com/rescuezilla/rescuezilla/issues/42))
+* Disks configured with Linux Logical Volume Manager (LVM) have limited byte-for-byte backup/restore and then only for certain configurations. (to be fixed by [#44](https://github.com/rescuezilla/rescuezilla/issues/44))
 * Only available in a 32-bit version (to be fixed with [#3](https://github.com/rescuezilla/rescuezilla/issues/3))
 * Much slower backup/restore than Clonezilla (being investigated as part of [#15](https://github.com/rescuezilla/rescuezilla/issues/15))
 
