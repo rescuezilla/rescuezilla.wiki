@@ -10,7 +10,7 @@ Please consider becoming a [Patreon](https://www.patreon.com/join/rescuezilla) t
 * LUKS encrypted disks not officially supported by graphical wizard (should still work without issue via falling back to byte-for-byte backup/restore) (to be fixed by [#42](https://github.com/rescuezilla/rescuezilla/issues/42))
 * Disks configured with Linux Logical Volume Manager (LVM) have limited byte-for-byte backup/restore and then only for certain configurations. (to be fixed by [#44](https://github.com/rescuezilla/rescuezilla/issues/44))
 * Only available in a 32-bit version (to be fixed with [#3](https://github.com/rescuezilla/rescuezilla/issues/3))
-* Much slower backup/restore than Clonezilla (being investigated as part of [#15](https://github.com/rescuezilla/rescuezilla/issues/15))
+* On systems with 16GB RAM of greater, much slower backup/restore than Clonezilla [without workaround](https://github.com/rescuezilla/rescuezilla/issues/15#issuecomment-611541952) (this will be fixed next release)
 
 See [FAQ](https://rescuezilla.com/help.html) and the [GitHub issues](https://github.com/rescuezilla/rescuezilla/issues) page for other items.
 
