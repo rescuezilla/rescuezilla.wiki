@@ -22,7 +22,7 @@ Conducting initial testing in a virtual machine environment means a much faster 
     * If you use a higher resolution monitor, you may wish to boost the Video Memory under the Display submenu
     * **You almost certainly want to add more virtual hard disks**.
     * It's suggested you add other Storage device controllers, such as IDE.
-      * Note: For certain drive controllers such as NVMe, the VirtualBox Extension Pack must first be installed. These has certain license conditions, so make sure to read the EULA.
+      * Note: For certain drive controllers such as NVMe, the VirtualBox Extension Pack must first be installed. These features have certain license conditions, so make sure to read the EULA.
     * For each of these controllers, remember to add new hard drives.
     * To keep things tidy, you may be worth assigning them a unique capacity each because you will likely be formatting and reformatting the drives.
     * You may wish to enable EFI on the System submenu, Motherboard tab and tick "Enable EFI (special OSes only). Please note that VirtualBox's EFI implementation does not enable Secure Boot verification.
