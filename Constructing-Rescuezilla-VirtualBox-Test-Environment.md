@@ -24,10 +24,12 @@ Conducting initial testing in a virtual machine environment means a much faster 
       * Note: For certain drive controllers such as NVMe, the VirtualBox Extension Pack must first be installed. These has certain license conditions, so make sure to read the EULA.
     * For each of these controllers, you probably want to add new hard drives.
     * To keep things tidy, you may be worth assigning them a unique capacity each because you will likely be formatting and reformatting the drives.
-    * You may wish to enable EFI on the System submenu, Motherboard tab and tick "Enable EFI (special OSes only) (please note, as of writing VirtualBox's EFI implementation does not enable Secure Boot verification)
+    * You may wish to enable EFI on the System submenu, Motherboard tab and tick "Enable EFI (special OSes only)
+    * Optional: Modify the VirtualBox network settings with eg, a Bridged Adapter, so that your host system can connect to the VM, so you can easily move files between your host system and VM (see below)
 7. Once you're ready to boot, start your new VM and select the Rescuezilla ISO image you want to test
 8. Once booted, format your virtual harddrives using GParted
-9. You should now be ready to test Rescuezilla
+10. Optional: You can install an SSH server by first running `passwd ubuntu`, then `apt-get update` and `apt-get install openssh-server`. If you are unfamiliar with VirtualBox network configuration (above), it's worth double checking if your host system can connect to your VM by using `ping`. If you are connectable, you should now be able to use SSH, scp and rsync. Though keep in mind the 'ubuntu' user is unprivileged.
+9. You are now be ready to test Rescuezilla
 
 Note: When you shutdown or reboot, the VM optical drive is ejected so don't forget to reselect the disk image.
 
