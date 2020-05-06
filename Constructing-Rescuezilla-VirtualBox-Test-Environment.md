@@ -24,6 +24,7 @@ Conducting initial testing in a virtual machine environment means a much faster 
       * Note: For certain drive controllers such as NVMe, the VirtualBox Extension Pack must first be installed. These has certain license conditions, so make sure to read the EULA.
     * For each of these controllers, you probably want to add new hard drives.
     * To keep things tidy, you may be worth assigning them a unique capacity each because you will likely be formatting and reformatting the drives.
+    * You may wish to enable EFI on the System submenu, Motherboard tab and tick "Enable EFI (special OSes only) (please note, as of writing VirtualBox's EFI implementation does not enable Secure Boot verification)
 7. Once you're ready to boot, start your new VM and select the Rescuezilla ISO image you want to test
 8. Once booted, format your virtual harddrives using GParted
 9. You should now be ready to test Rescuezilla
