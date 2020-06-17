@@ -1,16 +1,14 @@
 Please consider becoming a [Patreon](https://www.patreon.com/join/rescuezilla) to help fund Rescuezilla to improve on these limitations!
 
-* Rescuezilla only supports "imaging" (what Clonezilla calls "device-partition" mode), it does not support "cloning" (what Clonezilla calls "device-device" mode). In other words backup and restore are separate steps, with the backup file needing to be stored on a hard drive at least temporarily before it can be restored. (now captured as its own task [#47](https://github.com/rescuezilla/rescuezilla/issues/47))
-* Rescuezilla v1.0.5 officially supports backing up and restoring _entire_ disks. "Surgical" backup and restore of individual partitions is _very_ immature and is not recommended. (now captured as its own task [#46](https://github.com/rescuezilla/rescuezilla/issues/46))
+* Rescuezilla only supports "imaging" (what Clonezilla calls "device-partition" mode), it does not support "cloning" (what Clonezilla calls "device-device" mode). In other words backup and restore are separate steps, with the backup file needing to be stored on a hard drive at least temporarily before it can be restored. (now captured as its own task [#47](https://github.com/rescuezilla/rescuezilla/issues/47)) (this will be fixed in Rescuezilla v1.0.7)
+* Rescuezilla v1.0.5 officially supports backing up and restoring _entire_ disks. "Surgical" backup and restore of individual partitions is _very_ immature and is not recommended. (now captured as its own task [#46](https://github.com/rescuezilla/rescuezilla/issues/46)) (this will be fixed in Rescuezilla v1.0.7)
 * Backing up partitions to a larger drive does not automatically resize the partitions (to be fixed with [#18](https://github.com/rescuezilla/rescuezilla/issues/18))
 * Backing up to a drive smaller than the original (where sufficient free space) does not automatically resize the partitions (to be fixed with [#4](https://github.com/rescuezilla/rescuezilla/issues/4))
-* Does not yet support drives without a partition table (filesystem directly on the disk). This likely applies to most software/hardware RAID setups (now captured as its own task: [#43](https://github.com/rescuezilla/rescuezilla/issues/43))
+* Does not yet support drives without a partition table (filesystem directly on the disk). This likely applies to most software/hardware RAID setups (now captured as its own task: [#43](https://github.com/rescuezilla/rescuezilla/issues/43))  (this will be fixed in Rescuezilla v1.0.7)
 * Software RAID not supported by graphical wizard (to be fixed by [#45](https://github.com/rescuezilla/rescuezilla/issues/45))
 * Hardware RAID where multiple drives transparently appear as a single device should work without issues ONLY if [the drive has a partition table (#43)](https://github.com/rescuezilla/rescuezilla/issues/43)
-* LUKS encrypted disks not officially supported by graphical wizard (should still work without issue via falling back to byte-for-byte backup/restore) (to be fixed by [#42](https://github.com/rescuezilla/rescuezilla/issues/42))
-* Disks configured with Linux Logical Volume Manager (LVM) have limited byte-for-byte backup/restore and then only for certain configurations. (to be fixed by [#44](https://github.com/rescuezilla/rescuezilla/issues/44))
-* Only available in a 32-bit version (to be fixed with [#3](https://github.com/rescuezilla/rescuezilla/issues/3))
-* On systems with 16GB RAM of greater, much slower backup/restore than Clonezilla [without workaround](https://github.com/rescuezilla/rescuezilla/issues/15#issuecomment-611541952) (this will be fixed next release)
+* LUKS encrypted disks not officially supported by graphical wizard (should still work without issue via falling back to byte-for-byte backup/restore) (to be fixed by [#42](https://github.com/rescuezilla/rescuezilla/issues/42)) (this will be fixed in Rescuezilla v1.0.7)
+* Disks configured with Linux Logical Volume Manager (LVM) have limited byte-for-byte backup/restore and then only for certain configurations. (to be fixed by [#44](https://github.com/rescuezilla/rescuezilla/issues/44))  (this will be fixed in Rescuezilla v1.0.7)
 
 See [FAQ](https://rescuezilla.com/help.html) and the [GitHub issues](https://github.com/rescuezilla/rescuezilla/issues) page for other items.
 
