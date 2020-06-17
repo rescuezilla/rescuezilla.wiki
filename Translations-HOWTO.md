@@ -7,10 +7,10 @@ The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localizati
 ## Translations for users who are not developers
 
 1. Download the following files:
-  * [src/livecd/image/isolinux/isolinux.cfg](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/image/isolinux/isolinux.cfg)
-  * [src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko)
-  * [src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po)
-  * [src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko)
+  * [src/livecd/image/boot/grub/locale/de.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/image/boot/grub/locale/de.ko)
+  * [src/apps/graphical-shutdown/graphical-shutdown/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/graphical-shutdown/graphical-shutdown/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko)
+  * [src/apps/rescuezilla/rescuezilla/usr/share/rescuezilla/translations-rescuezilla/de.po](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/rescuezilla/rescuezilla/usr/share/rescuezilla/translations-rescuezilla/de.po)
+  * [src/apps/rescuezilla/rescuezilla/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/rescuezilla/rescuezilla/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko)
 2. Acknowledge that Rescuezilla is being active developed and is _not_ accepting any additional translations at this stage.
 3. Replace the English text in the four 'MENU LABEL' and 'TEXT HELP' English sections of the isolinux.cfg file with your language
 4. Modify the `msgstr` sections in the other 3 files with your translations, while trying to maintain things like linebreaks ("\n") if you can
