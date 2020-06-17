@@ -17,20 +17,6 @@ The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localizati
 5. Create a new GitHub issue with your translation files attached
 6. Wait for a developer to integrate your translation into a build
 
-## Translations for users who are developers
-
-The merged branches 'german.translation.by.chcatzsf' and 'french.translation.by.louvetch' provide a possible way to structure your commits:
-
-1. Add new locale to `src/livecd/chroot/etc/locale.nopurge`
-1. Add keymap and localized boot menu in `src/livecd/image/isolinux/isolinux.cfg`
-1. Add GNOME language pack (for GParted translation) in `chroot.steps.part.1.sh`
-1. Generate templates for rescuezilla, drive-reset and graphical-shutdown using xgettext (see below)
-1. Fill in the templates with your translations
-1. Test the *.ko file syntax using `msgfmt` (see build script)
-1. [Build ISO image](https://github.com/rescuezilla/rescuezilla/blob/master/docs/build_instructions/BUILD.ISO.IMAGE.md)
-1. Debug any syntax errors preventing /usr/local/sbin/rescuezilla from starting
-1. Once satisfied open a new pull request
-
 ## Generate empty translation template using xgettext
 
 Generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK+ files for string literals matching certain keywords.
