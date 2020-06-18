@@ -6,7 +6,7 @@ If you understand this and are willing to commit to returning to your translatio
 
 The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localization of the Perl script is handled by the Maketext library. Localization of the GTK+ files is handled by the gettext library.
 
-## Translations for users who are not developers
+## How to translate Rescuezilla
 
 1. Download the following files:
   * [src/livecd/image/boot/grub/locale/de.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/image/boot/grub/locale/de.ko)
@@ -18,13 +18,9 @@ The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localizati
 4. Create a new GitHub issue with your translation files attached
 5. Wait for a developer to integrate your translation into a build
 
-## Translations for users are developers
+## Developer notes
 
-Simply follow "Translations for users who are not developers" section. Optionally, you can do the integration work yourself to build and test your completed translation, then open a pull request.
-
-## Generate empty translation template using xgettext
-
-This section describes how developers can maintain consistency of Rescuezilla's translation files as active development occurs. This section is not of interest to people looking to translate Rescuezilla.
+This section describes how developers generate empty translation templates for Rescuezilla using xgettext. This section is not of interest to people looking to translate Rescuezilla.
 
 Generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK+ files for string literals matching certain keywords.
 
