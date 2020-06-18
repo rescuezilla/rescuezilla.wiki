@@ -14,14 +14,13 @@ The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localizati
   * [src/apps/rescuezilla/rescuezilla/usr/share/rescuezilla/translations-rescuezilla/de.po](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/rescuezilla/rescuezilla/usr/share/rescuezilla/translations-rescuezilla/de.po)
   * [src/apps/rescuezilla/rescuezilla/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/rescuezilla/rescuezilla/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko)
 2. Acknowledge that Rescuezilla is being active developed so is discouraging translations right now. If you choose to submit a translation you will be required to update it when Rescuezilla v1.0.7 is closer to release.
-3. Replace the English text in the four 'MENU LABEL' and 'TEXT HELP' English sections of the isolinux.cfg file with your language
-4. Modify the `msgstr` sections in the other 3 files with your translations, while trying to maintain things like linebreaks ("\n") if you can
-5. Create a new GitHub issue with your translation files attached
-6. Wait for a developer to integrate your translation into a build
+3. Modify the `msgstr` sections in the other 3 files with your translations, while trying to maintain things like linebreaks ("\n") if you can
+4. Create a new GitHub issue with your translation files attached
+5. Wait for a developer to integrate your translation into a build
 
 ## Translations for users are developers
 
-Simply "Translations for users who are not developers" section. Optionally, you can do the integration work yourself to build and test your completed translation, then open a pull request.
+Simply follow "Translations for users who are not developers" section. Optionally, you can do the integration work yourself to build and test your completed translation, then open a pull request.
 
 ## Generate empty translation template using xgettext
 
