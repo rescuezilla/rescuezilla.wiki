@@ -8,7 +8,7 @@
 
 These goals will only be achieved by developing and maintaining high-quality graphical front-ends to powerful system recovery tools, like partclone, testdisk and extundelete. All tools developed by Rescuezilla will be available from the package managers of regular Linux distributions.
 
-The [GitHub issues page](https://github.com/rescuezilla/rescuezilla/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Aenhancement) lists the fine-grain tasks needed to achieve this goal.
+Rescuezilla v1.0.7[ will add support to backup and restore images in Clonezilla format](https://github.com/rescuezilla/rescuezilla/projects/3).
 
 ## Sustainability
 
