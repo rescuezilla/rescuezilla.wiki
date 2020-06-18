@@ -19,7 +19,13 @@ The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localizati
 5. Create a new GitHub issue with your translation files attached
 6. Wait for a developer to integrate your translation into a build
 
+## Translations for users are developers
+
+Simply "Translations for users who are not developers" section. Optionally, you can do the integration work yourself to build and test your completed translation, then open a pull request.
+
 ## Generate empty translation template using xgettext
+
+This section describes how developers can maintain consistency of Rescuezilla's translation files as active development occurs. This section is not of interest to people looking to translate Rescuezilla.
 
 Generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK+ files for string literals matching certain keywords.
 
