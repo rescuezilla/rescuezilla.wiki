@@ -1,4 +1,6 @@
-Please note: Rescuezilla is being actively developed and is **not** accepting any additional translations at this stage. Further translations slows the pace of Rescuezilla development due to need to test an ever larger number of configurations. Also the translations are unlikely to be kept up to date as development continues along the [roadmap](https://github.com/rescuezilla/rescuezilla/wiki/Rescuezilla-Project-Roadmap).
+Please note: Rescuezilla is being actively developed and is generally **not** accepting any additional translations at this stage. The reason is task #67 still needs to be completed (to help stop translators wasting effort by translating lines which are not displayed to the user), and because Rescuezilla v1.0.7 will be make big changes that will mean your translation will need to be updated in a few months time. Also to a lesser extent, further translations slows the pace of Rescuezilla development due to need to test an ever larger number of configurations.
+
+If you understand this and are willing to commit to returning to your translation to update it (once Rescuezilla v1.0.7 is closer to release), then you may follow the instructions below.
 
 ## Introduction
 
@@ -11,7 +13,7 @@ The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localizati
   * [src/apps/graphical-shutdown/graphical-shutdown/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/graphical-shutdown/graphical-shutdown/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko)
   * [src/apps/rescuezilla/rescuezilla/usr/share/rescuezilla/translations-rescuezilla/de.po](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/rescuezilla/rescuezilla/usr/share/rescuezilla/translations-rescuezilla/de.po)
   * [src/apps/rescuezilla/rescuezilla/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/rescuezilla/rescuezilla/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko)
-2. Acknowledge that Rescuezilla is being active developed and is _not_ accepting any additional translations at this stage.
+2. Acknowledge that Rescuezilla is being active developed so is discouraging translations right now. If you choose to submit a translation you will be required to update it when Rescuezilla v1.0.7 is closer to release.
 3. Replace the English text in the four 'MENU LABEL' and 'TEXT HELP' English sections of the isolinux.cfg file with your language
 4. Modify the `msgstr` sections in the other 3 files with your translations, while trying to maintain things like linebreaks ("\n") if you can
 5. Create a new GitHub issue with your translation files attached
