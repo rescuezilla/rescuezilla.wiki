@@ -33,4 +33,4 @@ xgettext --join --no-location --add-comments --no-wrap --keyword \
 src/livecd/chroot/usr/local/sbin/rescuezilla
 
 ```
-Maketext is used by the Perl script to load text-based *.po files (from `/usr/share/rescuezilla/translations-rescuezilla/de.po`), and gettext is used by the GTK+ toolkit to load binary *.mo files from (`src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.mo`). These binary *.mo format files are converted from a text format by the build script using the `msgfmt` utility.
+Maketext is used by the Perl script to load text-based *.po files (from `/usr/share/rescuezilla/translations-rescuezilla/de.po`), and gettext is used by the GTK+ toolkit to load binary *.mo files from (`src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.mo`). These binary *.mo format files are converted from a text format by the build scripts using the `msgfmt` utility.
