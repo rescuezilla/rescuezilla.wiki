@@ -2,10 +2,6 @@ Please note: Rescuezilla is being actively developed and is generally **not** ac
 
 If you understand this and are willing to commit to returning to your translation to update it (once Rescuezilla v1.0.7 is closer to release), then you may follow the instructions below.
 
-## Introduction
-
-The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localization of the Perl script is handled by the Maketext library. Localization of the GTK+ files is handled by the gettext library.
-
 ## How to translate Rescuezilla
 
 1. Download the following files:
@@ -22,7 +18,9 @@ The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localizati
 
 This section describes how developers generate empty translation templates for Rescuezilla using xgettext. This section is not of interest to people looking to translate Rescuezilla.
 
-Generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK+ files for string literals matching certain keywords.
+The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localization of the Perl script is handled by the Maketext library. Localization of the GTK+ files is handled by the gettext library.
+
+The following command generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK+ files for string literals matching certain keywords.
 
 ```
 xgettext --no-location --language=Glade \
