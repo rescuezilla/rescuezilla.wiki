@@ -1,21 +1,25 @@
 # Bugs in unofficial Redo Backup updates
 
+Note: This page is intended for users of the old, unofficial updates made to _Redo Backup and Recovery_ (prior to the Rescuezilla project) who wish to restore their backup using Rescuezilla.
+
 ## Background
 
-Before a new maintainer revived the *Redo Backup and Recovery* project in Nov 2019 under the name 'Rescuezilla', the last formally managed version of *Redo Backup and Recovery* was v1.0.4 which was released in 2012 by the original author and was based on the then-current Ubuntu 12.04 (Precise) operating system. Between 2012 and 2017, in an attempt to better support newer computer hardware and to translate Redo Backup into other languages, several intrepid users on the *Redo Backup and Recovery* Sourceforge forum uploaded their own unofficial updates based on more recent versions of the Ubuntu operating system. Many end-users have created backups of important drives using these unofficial *Redo Backup and Recovery* updates -- sometimes without even realizing it, because the unofficial updates usually did not make sure their Redo version numbers were unique.
+Before a new maintainer revived the abandoned *Redo Backup and Recovery* project in Nov 2019 under the name 'Rescuezilla', the last formally managed version of *Redo Backup and Recovery* was v1.0.4 which was released in 2012 by the original author and was based on the then-current Ubuntu 12.04 (Precise) operating system. Between 2012 and 2017, in an attempt to better support newer computer hardware and to translate Redo Backup into other languages, several intrepid users on the *Redo Backup and Recovery* Sourceforge forum uploaded their own unofficial updates based on more recent versions of the Ubuntu operating system. Historically, many end-users have created backups of important drives using these unofficial *Redo Backup and Recovery* updates -- sometimes without even realizing it, because the unofficial updates usually did not make sure their Redo version numbers were unique.
 
-Unfortunately, some of these **unofficial *Redo Backup and Recovery* updates contain several extremely severe bugs that can cause data to either not be backed up, or not be able to be restored correctly.** These extremely severe bugs have never been present in Rescuezilla, due to the much more diligent testing done before every release. **Users wanting to restore backups created by these old unofficial updates needs to understand how badly their existing backups may be corrupted and therefore unable to be fully restored.** This page provides bug advisories for these old unofficial updates.
+Unfortunately, some of these **old unofficial *Redo Backup and Recovery* updates contain several extremely severe bugs that can cause data to either not be backed up, or not be able to be restored correctly.** These extremely severe bugs have never been present in Rescuezilla, due to the much more diligent testing done before every release. **Users wanting to restore backups created by these old unofficial updates needs to understand how badly their existing backups may be corrupted and therefore unable to be fully restored.** This page provides bug advisories for these old unofficial updates.
 
 To provide the best possible experience, from Rescuezilla v1.0.5.1 backups made by these old unofficial releases are restored on a best-effort basis as far as practical, including informational messages when Rescuezilla detects a corrupted backup. Some of the backups created by these unofficial updates will restore completely without any issues. Other backups created by these unofficial updates are corrupted in ways that require careful command-line intervention to salvage all data and fully restore a system. Still other backups created by these unofficial updates are impossible to restore because the data may not have been properly backed up in the first place.
 
-If anybody has issues restoring a potentially corrupt backup using the latest Rescuezilla version, support is available on the [*Redo Backup and Recovery* Sourceforge discussion forum](https://sourceforge.net/p/redobackup/discussion/1169664/). If you need help, please create a new topic with as much detail as possible. The Rescuezilla maintainer can try and help you do what it takes to get your system bootable. It is worth re-iterating that Rescuezilla is the formal continuation of *Redo Backup and Recovery* and with diligent testing has avoided all the bugs listed below.
+If anybody has issues restoring a potentially corrupt backup using the latest Rescuezilla version, support is available on the [*Rescuezilla* Sourceforge support forum](https://sourceforge.net/p/rescuezilla/discussion/support/). If you need help, please create a new topic with as much detail as possible. The Rescuezilla maintainer can try and help you do what it takes to get your system bootable. It is worth re-iterating that Rescuezilla is the a formal fork of *Redo Backup and Recovery* and with diligent testing has avoided all the bugs listed below.
 
 ## Identifying Redo Backup versions
 
-The following table describes the updates that were released between the official Redo Backup v1.0.4 and the official continuation Rescuezilla v1.0.5.
+The following table describes the updates that were released between the official Redo Backup v1.0.4 and the Rescuezilla fork.
 
-Date       | User        | Ubuntu\* | Language    | ISO image filename               | Redo version  | Linux kernel
+Date       | User        | Ubuntu\* | Language    | ISO image filename               | Version       | Linux kernel
 ---------- | ----------- | -------- | ----------- | -------------------------------- | ------------- | ------------
+2020-06-17 | rescuezilla | 20.04    | EN/FR/DE/ES | rescuezilla-1.0.6-64bit.iso      | 1.0.6         | 5.4.0-37
+2020-06-12 | redorescue† | Debian 9†| English     | redorescue-2.0.0.iso†            | 2.0.0†        | 4.9.0-12
 2020-03-24 | rescuezilla | 18.04.4  | EN/FR/DE/ES | redobackup-livecd-1.0.5.1.iso    | 1.0.5.1       | 5.3.0.42
 2019-11-08 | rescuezilla | 18.04.3  | EN/FR/DE    | redobackup-livecd-1.0.5.iso      | 1.0.5         | 5.0.0-32
 2017-06-27 | louvetch    | 16.04.2  | English     | redobackup_upgrade_en.iso        | 1.0.4         | 4.4.0-78
@@ -30,6 +34,8 @@ Date       | User        | Ubuntu\* | Language    | ISO image filename          
 2012-11-20 | redobackup  | 12.04.1  | English     | redobackup-livecd-1.0.4.iso      | 1.0.4         | 3.2.0-23
 
 \* The version numbers for the Ubuntu operating systems are form XX.YY.Z, where XX is the year 20XX, YY is the month (the month is always April or October because Ubuntu releases every 6 months) and "Z" is the 6-monthly "point release" for Ubuntu long-term support release. These "point releases" provide a more recent Linux kernel for better support for modern hardware.
+
+† In June 2020: the original _Redo Backup and Recovery_ author [resurfaced](https://sourceforge.net/p/redobackup/discussion/general/thread/d0e37c4750/) after a 7.5 year absence to release "Redo Rescue". The Redo Rescue author has expressed little interest in adding robust backwards compatibility for the unofficial _Redo Backup and Recovery_ versions discussed on this page and is not yet [correctly supporting the Redo 1.x image format by providing optional older versions of the partclone and sfdisk utilities for proper backwards compatibility](https://github.com/rescuezilla/rescuezilla/issues/77). The Redo Rescue author says "[We're thankful Rescuezilla exists to help users affected by circumstances such as these"](https://sourceforge.net/p/redobackup/discussion/general/thread/d0e37c4750/#d02a/c9cf/7ace/8091/64a0/b514).
 
 ---
 
