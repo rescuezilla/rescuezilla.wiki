@@ -16,7 +16,7 @@ If anybody has issues restoring a potentially corrupt backup using the latest Re
 
 The following table describes the updates that were released between the official Redo Backup v1.0.4 and the Rescuezilla fork.
 
-Date       | User        | Ubuntu\* | Language    | ISO image filename               | Version       | Linux kernel
+Date       | User        | Ubuntu\* | Language    | ISO image filename               | Version       | Linux
 ---------- | ----------- | -------- | ----------- | -------------------------------- | ------------- | ------------
 2020-06-17 | rescuezilla | 20.04    | EN/FR/DE/ES | rescuezilla-1.0.6-64bit.iso      | 1.0.6         | 5.4.0-37
 2020-06-12 | redorescue† | Debian 9†| English     | redorescue-2.0.0.iso†            | 2.0.0†        | 4.9.0-12
