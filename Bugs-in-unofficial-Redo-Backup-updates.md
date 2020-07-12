@@ -46,9 +46,9 @@ As can be seen from the table, the authors of the unofficial Redo Backup updates
 1. Boot the unknown *Redo Backup and Recovery* media 
 2. Open a terminal (Start -> Accessories -> Terminal)
 3. To get the Linux kernel version, type “uname -r” without quotes
-   * Compare the output to the table above to determine your version (you can ignore the "-generic" part)
+   * Compare the output to the 'Linux' column in the table above to determine your version (you can ignore the "-generic" part)
 4. To get the Ubuntu version, type “lsb_release -d” without quotes (make sure you type underscore and dash correctly).
-   * Compare the output to the table above to determine your version
+   * Compare the output to the 'Ubuntu' column in the table above to determine your version
 ![](https://media.githubusercontent.com/media/rescuezilla/rescuezilla/master/docs/images/bugs.in.old.unofficial.updates/identifying.unofficial.redo.backup.updates.png)
 5. Now that you have identified the version, you can check below to understand the bugs that have affected your backups
 6. If you want to try and restore a backup created with an unofficial update, consider using the latest version of Rescuezilla. Rescuezilla is more stable than the old unofficial Redo Backup updates and provides important informational messages about how to recover data.
