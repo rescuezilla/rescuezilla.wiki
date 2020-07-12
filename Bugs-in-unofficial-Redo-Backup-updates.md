@@ -16,22 +16,22 @@ If anybody has issues restoring a potentially corrupt backup using the latest Re
 
 The following table describes the updates that were released between the official Redo Backup v1.0.4 and the Rescuezilla fork.
 
-Date         | User        | Ubuntu\* | Language    | ISO image filename               | Version       | Linux
------------- | ----------- | -------- | ----------- | -------------------------------- | ------------- | ------------
-2020-06-17   | rescuezilla | 20.04    | EN/FR/DE/ES | rescuezilla-1.0.6-64bit.iso      | 1.0.6         | 5.4.0-37
-2020-06-12   | redorescue† | Debian 9†| English     | redorescue-2.0.0.iso†            | 2.0.0†        | 4.9.0-12
-2020-03-24   | rescuezilla | 18.04.4  | EN/FR/DE/ES | redobackup-livecd-1.0.5.1.iso    | 1.0.5.1       | 5.3.0.42
-2019-11-08   | rescuezilla | 18.04.3  | EN/FR/DE    | redobackup-livecd-1.0.5.iso      | 1.0.5         | 5.0.0-32
-2017-06-27   | louvetch    | 16.04.2  | English     | redobackup_upgrade_en.iso        | 1.0.4         | 4.4.0-78
-2017-03-27   | louvetch    | 16.04.1  | French      | redobackup_upgrade_fr.iso        | 1.0.5_fr      | 4.4.0-59
-2016-02-24   | OAM775      | 12.04.5  | English     | redo_1204.5_20160223.iso         | 1.0.4         | 3.13.0-79
-2016-02-23   | OAM775      | 12.04.5  | English     | redo_1204_20160222.iso           | 1.0.4         | 3.2.0-98
-2015-09-18   | chcatzsf    | 14.04.3  | German      | redo_de_14.04LTS.iso             | 1.0.4 de_DE   | 3.13.0-63
-2014-08-10   | BuddyNorth  | N/A      | English     | N/A ("Post awaiting moderation") | N/A           | N/A
-2014-04-04   | chcatzsf    | 13.10    | German      | redo.iso                         | 1.0.4 de_DE   | 3.11.0-12
-2014-12-29   | OAM775      | 12.04.5  | English     | redo_dec_2014.iso                | 1.0.4         | 3.13.0-43
-2014-08-25   | OAM775      | 12.04    | English     | redo_hwe.iso                     | 1.0.4         | 3.13.0-34
-2012-11-20   | redobackup  | 12.04.1  | English     | redobackup-livecd-1.0.4.iso      | 1.0.4         | 3.2.0-23
+| Date         | User        | Ubuntu\* | Language    | ISO image filename               | Version       | Linux        |
+| ------------ | ----------- | -------- | ----------- | -------------------------------- | ------------- | ------------ |
+| 2020-06-17   | rescuezilla | 20.04    | EN/FR/DE/ES | rescuezilla-1.0.6-64bit.iso      | 1.0.6         | 5.4.0-37     |
+| 2020-06-12   | redorescue† | Debian 9†| English     | redorescue-2.0.0.iso†            | 2.0.0†        | 4.9.0-12     |
+| 2020-03-24   | rescuezilla | 18.04.4  | EN/FR/DE/ES | redobackup-livecd-1.0.5.1.iso    | 1.0.5.1       | 5.3.0.42     |
+| 2019-11-08   | rescuezilla | 18.04.3  | EN/FR/DE    | redobackup-livecd-1.0.5.iso      | 1.0.5         | 5.0.0-32     |
+| 2017-06-27   | louvetch    | 16.04.2  | English     | redobackup_upgrade_en.iso        | 1.0.4         | 4.4.0-78     |
+| 2017-03-27   | louvetch    | 16.04.1  | French      | redobackup_upgrade_fr.iso        | 1.0.5_fr      | 4.4.0-59     |
+| 2016-02-24   | OAM775      | 12.04.5  | English     | redo_1204.5_20160223.iso         | 1.0.4         | 3.13.0-79    |
+| 2016-02-23   | OAM775      | 12.04.5  | English     | redo_1204_20160222.iso           | 1.0.4         | 3.2.0-98     |
+| 2015-09-18   | chcatzsf    | 14.04.3  | German      | redo_de_14.04LTS.iso             | 1.0.4 de_DE   | 3.13.0-63    |
+| 2014-08-10   | BuddyNorth  | N/A      | English     | N/A ("Post awaiting moderation") | N/A           | N/A          |
+| 2014-04-04   | chcatzsf    | 13.10    | German      | redo.iso                         | 1.0.4 de_DE   | 3.11.0-12    |
+| 2014-12-29   | OAM775      | 12.04.5  | English     | redo_dec_2014.iso                | 1.0.4         | 3.13.0-43    |
+| 2014-08-25   | OAM775      | 12.04    | English     | redo_hwe.iso                     | 1.0.4         | 3.13.0-34    |
+| 2012-11-20   | redobackup  | 12.04.1  | English     | redobackup-livecd-1.0.4.iso      | 1.0.4         | 3.2.0-23     |
 
 \* The version numbers for the Ubuntu operating systems are form XX.YY.Z, where XX is the year 20XX, YY is the month (the month is always April or October because Ubuntu releases every 6 months) and "Z" is the 6-monthly "point release" for Ubuntu long-term support release. These "point releases" provide a more recent Linux kernel for better support for modern hardware.
 
