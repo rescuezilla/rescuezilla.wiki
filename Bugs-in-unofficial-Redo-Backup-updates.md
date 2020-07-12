@@ -58,7 +58,7 @@ As can be seen from the table, the authors of the unofficial Redo Backup updates
 
 The most recent and most popular unofficial Redo Backup update was by Sourceforge user louvetch, who released a French-language ISO in March 2017 and an English-language ISO in June 2017, both based upon the then-current Ubuntu 16.04 (Xenial) operating system.
 
-Please note, these bugs effect both the French language and English language ISO.
+Please note, these bugs affect both the French language and English language ISO.
 
 Severity | Bug | Root cause | Solution
 ---------- | ---------- | ---------- | ----------
