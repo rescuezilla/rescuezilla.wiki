@@ -1,6 +1,6 @@
 # Bugs in unofficial Redo Backup updates
 
-Note: This page is intended for users of the old, unofficial updates made to _Redo Backup and Recovery_ (prior to the Rescuezilla project) who wish to restore their backup using Rescuezilla.
+Note: This page is intended for users of the old unofficial _Redo Backup and Recovery_ versions that were released by various authors before the Rescuezilla project unified everything. This page describes how to restore such backups using Rescuezilla, and where to get further help if required.
 
 ## Background
 
