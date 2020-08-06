@@ -37,7 +37,7 @@ The following table describes the updates that were released between the officia
 
 \* The version numbers for the Ubuntu operating systems are form XX.YY.Z, where XX is the year 20XX, YY is the month (the month is always April or October because Ubuntu releases every 6 months) and "Z" is the 6-monthly "point release" for Ubuntu long-term support release. These "point releases" provide a more recent Linux kernel for better support for modern hardware.
 
-† In June 2020: the original _Redo Backup and Recovery_ author [resurfaced](https://sourceforge.net/p/redobackup/discussion/general/thread/d0e37c4750/) after a 7.5 year absence to release "Redo Rescue". The Redo Rescue author has expressed [little interest]((https://sourceforge.net/p/redobackup/discussion/general/thread/d0e37c4750/#d02a/c9cf/7ace/8091/64a0/b514)) in adding complete and robust backwards compatibility for the unofficial _Redo Backup and Recovery_ versions (which this Wiki page is dedicated to documenting).
+† In June 2020: the original _Redo Backup and Recovery_ author [resurfaced](https://sourceforge.net/p/redobackup/discussion/general/thread/d0e37c4750/) after a 7.5 year absence to release "Redo Rescue". The Redo Rescue author has expressed [little interest](https://sourceforge.net/p/redobackup/discussion/general/thread/d0e37c4750/#d02a/c9cf/7ace/8091/64a0/b514) in adding complete and robust backwards compatibility for the unofficial _Redo Backup and Recovery_ versions (which this Wiki page is dedicated to documenting).
 
 ---
 
