@@ -112,11 +112,11 @@ High | Many high severity bugs (and even more medium/low severity bugs) affect t
 
 As mentioned, there aren't more bugs in OAM775's releases because they continued to use Ubuntu 12.04, so benefited from the stability of an Ubuntu long-term support release.
 
-Popularity: OAM775's releases are hosted on Google Drive, which does not provide download statistics. There are two Sourceforge threads with a combined 10500 views (it is likely that there has been much fewer than 10500 downloads of the two releases). There is at least [one](https://virtualmedia.online.net/ubuntu/) obscure mirror, but it doesn't appear popular.
+Popularity: OAM775's releases are hosted on Google Drive, which does not provide download statistics. There are two Sourceforge threads with a combined 10500 views (it is likely that there has been much fewer than 10500 downloads of the two releases). There is at least [one](https://virtualmedia.online.net/redobackup/) obscure mirror, but it doesn't appear popular.
 
 ## Bugs in Rescuezilla v1.0.5 and newer
 
-Rescuezilla is the formal continuation of the *Redo Backup and Recovery* project by a careful and diligent new maintainer. Rescuezilla is thoroughly tested using Windows, Linux, and Mac environments and does not contain any of the bugs described above. The project but has also discovered and fixed many bugs that affect all prior versions of *Redo Backup and Recovery* including the official v1.0.4 version. Even with thorough testing, bugs inevitably have been found. These are listed in the 'bug advisories' section on the Rescuezilla download page. The list is kept up to date so please regularly consult it as well as the backwards compatibility matrix.  
+Rescuezilla is a systematic revival of the *Redo Backup and Recovery* project by a careful and diligent new maintainer. Rescuezilla is thoroughly tested using Windows, Linux, and Mac environments and does not contain any of the bugs described above. The project but has also discovered and fixed many bugs that affect all prior versions of *Redo Backup and Recovery* including the official v1.0.4 version. Even with thorough testing, bugs inevitably have been found. These are listed in the 'bug advisories' section on the Rescuezilla download page. The list is kept up to date so please regularly consult it as well as the backwards compatibility matrix.  
 
 It is highly recommended any users of an unofficial update of Redo Backup upgrade to [the latest version of Rescuezilla](https://github.com/rescuezilla/rescuezilla/releases/latest). Rescuezilla v1.0.5.1 can restore backups made by any of the 8 unofficial updates on a best-effort basis while providing important informational messages if a corrupted backup is detected.
 
