@@ -1,36 +1,18 @@
-Please note: Rescuezilla is being actively developed and is generally **not** accepting any additional translations until mid-October 2020. The reason is task [#67](https://github.com/rescuezilla/rescuezilla/issues/67) still needs to be completed (to help stop translators wasting effort by translating lines which are not displayed to the user), and because Rescuezilla v1.0.7 will be make big changes that will mean your translation will need to be updated in a few months time. Also to a lesser extent, further translations slows the pace of Rescuezilla development due to need to test an ever larger number of configurations.
+Rescuezilla has already been translated into the following languages:
 
-**Rescuezilla will start accepting additional translations after the major upgrade which will be released in mid-October 2020 (a few weeks away)**
+* English (en-US)
+* French/Français (fr-FR)
+* German/Deutsch (de-DE)
+* Spanish/Español (es-ES)
+* Turkish/Türkçe (tr-TR) (IN PROGRESS)
+
+Rescuezilla accepts all translations. If you would like to translate Rescuezilla into your own language, please follow the next section.
 
 ## How to translate Rescuezilla
 
 1. Download the following files:
   * [src/livecd/image/boot/grub/locale/de.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/livecd/image/boot/grub/locale/de.ko)
-  * [src/apps/graphical-shutdown/graphical-shutdown/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/graphical-shutdown/graphical-shutdown/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko)
-  * [src/apps/rescuezilla/rescuezilla/usr/share/rescuezilla/translations-rescuezilla/de.po](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/rescuezilla/rescuezilla/usr/share/rescuezilla/translations-rescuezilla/de.po)
   * [src/apps/rescuezilla/rescuezilla/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/rescuezilla/rescuezilla/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko)
-2. Acknowledge that Rescuezilla is being active developed so is not accepting new translations right now.
-3. Modify the `msgstr` sections in all the files above with your translations, while trying to maintain things like linebreaks ("\n") if you can
-4. Create a new GitHub issue with your translation files attached
-5. Wait for a developer to integrate your translation into a build
-
-## Developer notes
-
-This section describes how developers generate empty translation templates for Rescuezilla using xgettext. This section is not of interest to people looking to translate Rescuezilla.
-
-The main Rescuezilla program is a Perl script using the GTK+ toolkit. Localization of the Perl script is handled by the Maketext library. Localization of the GTK+ files is handled by the gettext library.
-
-The following command generates (unpopulated) *.ko and *.po translation files using xgettext to parse the Perl scripts and GTK+ files for string literals matching certain keywords.
-
-```
-xgettext --no-location --language=Glade \
---output=./src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.ko \
-./src/livecd/chroot/usr/share/rescuezilla/rescuezilla.glade
-
-xgettext --join --no-location --add-comments --no-wrap --keyword \
---keyword="loc" --language=Perl \
---output=src/livecd/chroot/usr/share/rescuezilla/translations-rescuezilla/de.po \
-src/livecd/chroot/usr/local/sbin/rescuezilla
-
-```
-Maketext is used by the Perl script to load text-based *.po files (from `/usr/share/rescuezilla/translations-rescuezilla/de.po`), and gettext is used by the GTK+ toolkit to load binary *.mo files from (`src/livecd/chroot/usr/share/locale/de/LC_MESSAGES/rescuezilla.mo`). These binary *.mo format files are converted from a text format by the build scripts using the `msgfmt` utility.
+  * [src/apps/graphical-shutdown/graphical-shutdown/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko](https://raw.githubusercontent.com/rescuezilla/rescuezilla/master/src/apps/graphical-shutdown/graphical-shutdown/usr/share/locale/de/LC_MESSAGES/graphical-shutdown.ko)
+2. Modify the `msgstr` sections in all the files above with your translations, while trying to maintain things like linebreaks ("\n") if you can
+3. Create a new GitHub issue with your translation files attached.
