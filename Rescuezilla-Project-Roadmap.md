@@ -6,7 +6,9 @@
 
 ## Pathway
 
-These goals will only be achieved by developing and maintaining high-quality graphical front-ends to powerful system recovery tools, like partclone, testdisk and extundelete. Future plans include a graphical tool to extract individual files from backup images, a data-salvage tool to rescue data from dying hard drives and much more!
+These goals will only be achieved by developing and maintaining high-quality graphical front-ends to powerful system recovery tools, like partclone, testdisk and extundelete.
+
+Future plans include a graphical tool to extract individual files from backup images, a data-salvage tool to rescue data from dying hard drives and much more!
 
 All tools developed by Rescuezilla will be available from the package managers of regular Linux distributions.
 
