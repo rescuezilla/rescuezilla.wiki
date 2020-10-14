@@ -6,9 +6,9 @@
 
 ## Pathway
 
-These goals will only be achieved by developing and maintaining high-quality graphical front-ends to powerful system recovery tools, like partclone, testdisk and extundelete. All tools developed by Rescuezilla will be available from the package managers of regular Linux distributions.
+These goals will only be achieved by developing and maintaining high-quality graphical front-ends to powerful system recovery tools, like partclone, testdisk and extundelete. Future plans include a graphical tool to extract individual files from backup images, a data-salvage tool to rescue data from dying hard drives and much more!
 
-Rescuezilla v1.0.7 [will be adding support](https://github.com/rescuezilla/rescuezilla/projects/3) for backing up and restoring images in Clonezilla format (among other major upgrades), and is scheduled for release in mid-October 2020.
+All tools developed by Rescuezilla will be available from the package managers of regular Linux distributions.
 
 ## Sustainability
 
