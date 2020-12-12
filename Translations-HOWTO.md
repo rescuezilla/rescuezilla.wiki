@@ -4,8 +4,8 @@ Rescuezilla has already been translated into the following languages:
 * French/Français (fr-FR)
 * German/Deutsch (de-DE)
 * Spanish/Español (es-ES)
-* Portuguese (Brazilian)/Português brasileiro (pt-BR) ([Translation complete, will be released in Rescuezilla v2.1 in a few weeks](https://github.com/rescuezilla/rescuezilla/issues/128))
-* Polish / Polski (pl-PL) ([Translation complete, will be released in Rescuezilla v2.1 in a few weeks](https://github.com/rescuezilla/rescuezilla/issues/135))
+* Portuguese (Brazilian)/Português brasileiro (pt-BR)
+* Polish / Polski (pl-PL)
 * Turkish/Türkçe (tr-TR) (Translation currently [in progress](https://github.com/rescuezilla/rescuezilla/issues/89))
 
 Rescuezilla accepts all translations. If you would like to translate Rescuezilla into your own language, please follow the next section.
