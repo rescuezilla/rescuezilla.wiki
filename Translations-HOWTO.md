@@ -8,7 +8,7 @@ Rescuezilla has already been translated into the following languages:
 * Polish / Polski (pl-PL)
 * Italian / Italiano (it-IT)
 * Turkish/Türkçe (tr-TR) ([awaiting translation](https://github.com/rescuezilla/rescuezilla/issues/89))
-* 中文/Chinese (Simplified) (zh-CN) ([translation in progress by user XuCpeng](https://github.com/XuCpeng/rescuezilla/commit/da77611eaaedddc01807058c6de9d3cd3c0ab131))
+* 简体中文/Chinese (Simplified) (zh-CN) ([translation in progress by user XuCpeng](https://github.com/XuCpeng/rescuezilla/commit/da77611eaaedddc01807058c6de9d3cd3c0ab131))
 
 Rescuezilla accepts all translations. If you would like to translate Rescuezilla into your own language, please follow the next section.
 
