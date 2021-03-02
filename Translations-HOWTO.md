@@ -13,9 +13,6 @@ Rescuezilla has already been translated into the following languages:
 * Turkish/Türkçe (tr-TR) ([awaiting translation](https://github.com/rescuezilla/rescuezilla/issues/89))
 * 简体中文/Chinese (Simplified) (zh-CN) ([translation complete](https://github.com/rescuezilla/rescuezilla/issues/191))
 
-简体中文 (zh-CN) ([Translation complete)](https://github.com/rescuezilla/rescuezilla/issues/191))
- ([translation in progress by user XuCpeng]())
-
 Rescuezilla accepts all translations. If you would like to translate Rescuezilla into your own language, please follow the next section.
 
 ## How to translate Rescuezilla
