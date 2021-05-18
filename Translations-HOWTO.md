@@ -2,6 +2,6 @@
 
 Rescuezilla accepts all translations:
 
-1. Visit: https://hosted.weblate.org/projects/rescuezilla/
+1. Visit: https://hosted.weblate.org/projects/rescuezilla/#languages
 2. Choose an existing language, or add a new language
 3. Translate as much Rescuezilla as you like!
