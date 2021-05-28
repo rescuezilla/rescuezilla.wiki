@@ -1,4 +1,4 @@
-# Bugs in unofficial Redo Backup updates
+# Installing Rescuezilla as a rescue partition
 
 This page is for advanced Linux users who want to have Rescuezilla installed as a "rescue partition".
 
