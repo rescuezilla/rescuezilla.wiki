@@ -7,7 +7,7 @@ Important: Rescuezilla is currently most widely tested within the the official I
 ### Installing
 
 1. Consider if the [pre-made ISO image](https://github.com/rescuezilla/rescuezilla/releases/latest) is more suitable for your use-case
-2. Download deb package the [releases page](https://github.com/rescuezilla/rescuezilla/releases/latest) (scroll down to the 'Assets' section)
+2. Download deb package the [releases page](https://github.com/rescuezilla/rescuezilla/releases/latest) (it's under the 'Assets' section right at the bottom)
 3. On your host environment, run `sudo apt-get update` then `sudo apt-get install gdebi`
 4. Install the deb package using eg, `sudo gdebi ~/Downloads/rescuezilla_2.2-1_all.deb` (Rescuezilla has a lot of dependencies)
 5. **Add the line 'nbd' to `/etc/modules` and reboot. THIS IS VERY IMPORTANT.**
