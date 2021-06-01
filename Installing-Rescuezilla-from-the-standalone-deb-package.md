@@ -18,4 +18,4 @@ Important: Rescuezilla is currently most widely tested within the the official I
 
 #### Rescuezilla gets stuck at "Identifying disk drives..."
 
-The issue is the 'nbd' Linux kernel module. Rescuezilla tries to loads it with modprobe, but it appears to take time to fully initialize so the nbd-client hangs forever. The best solution is to simply add 'nbd' to `/etc/modules` and reboot, just like step 5 of the instructions above has documented :)
+The issue is the 'nbd' Linux kernel module. Rescuezilla tries to loads it with modprobe, but it appears to take time to fully initialize so when the `nbd-client` command goes to use it it hangs forever. **The best solution is to simply add 'nbd' to `/etc/modules` and reboot**, just like step 5 of the instructions above has documented :)
