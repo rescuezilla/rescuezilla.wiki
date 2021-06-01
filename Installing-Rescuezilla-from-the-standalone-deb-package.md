@@ -1,6 +1,6 @@
 Note: [You can download the latest Rescuezilla ISO image here](https://github.com/rescuezilla/rescuezilla/releases/latest). This page is intended for advanced Linux users.
 
-Rescuezilla is distributed a 300kb (yes kilobyte) deb package that can be installed on Ubuntu 20.04, and likely on environments like Debian and Linux Mint. Though the Rescuezilla deb package still has a lot of dependencies like the `qemu-utils` package that provides support for restoring virtual machines, so the total install is still hundreds of megabytes. In the future the dependencies may be optimized so more are "suggested"/optional.
+The Rescuezilla ISO image is about 1gb in size, but the main Rescuezilla application is also distributed a 300kb (yes kilobyte) deb package that can be installed on Ubuntu 20.04 or newer (and likely on environments like Debian and Linux Mint too). Though the Rescuezilla deb package still has a lot of dependencies like the `qemu-utils` package that provides support for restoring virtual machines, so the total install is still hundreds of megabytes. In the future the dependencies may be optimized so more are "suggested"/optional.
 
 Important: Rescuezilla is currently most widely tested within the the official ISO image, and there are some dependencies that Rescuezilla compiles that are not yet provided by Debian/Ubuntu/Linux Mint package managers (eg. partclone-nbd/partclone-utils). Installing  from deb package will only get you Backup/Restore/Clone features, and not yet Image Explorer.
 
