@@ -10,7 +10,7 @@ Important: Rescuezilla is currently most widely tested within the the official I
 2. Download deb package the [releases page](https://github.com/rescuezilla/rescuezilla/releases/latest) (scroll down to the 'Assets' section)
 3. On your host environment, run `sudo apt-get update` then `sudo apt-get install gdebi`
 4. Install the deb package using eg, `sudo gdebi ~/Downloads/rescuezilla_2.2-1_all.deb` (Rescuezilla has a lot of dependencies)
-5. Add the line 'nbd' to `/etc/modules` and reboot. **This is very important**
+5. **Add the line 'nbd' to `/etc/modules` and reboot. This is very important**
 6. Launch Rescuezilla using `/usr/sbin/rescuezilla`
 7. Enjoy using the Backup/Restore/Clone features (but not yet Image Explorer)
 
@@ -18,4 +18,4 @@ Important: Rescuezilla is currently most widely tested within the the official I
 
 1. Rescuezilla gets stuck at "Identifying disk drives..."
 
-The issue is the 'nbd' module. Rescuezilla loads it with modprobe, but it appears to take time to fully initialize. The best solution is to simply add 'nbd' to `/etc/modules` and reboot. 
+The issue is the 'nbd' Linux kernel module. Rescuezilla tries to loads it with modprobe, but it appears to take time to fully initialize so the nbd-client hangs forever. The best solution is to simply add 'nbd' to `/etc/modules` and reboot, just like step 5 of the instructions above has documented :)
