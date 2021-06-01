@@ -1,0 +1,21 @@
+Note: [You can download the latest Rescuezilla ISO image here](https://github.com/rescuezilla/rescuezilla/releases/latest). This page is intended for advanced Linux users.
+
+Rescuezilla is distributed a 300kb (yes kilobyte) deb package that can be installed on Ubuntu 20.04, and likely on environments like Debian and Linux Mint. Though this package has many required dependencies like `qemu-nbd`, so the total install is still hundreds of megabytes. In the future the dependencies may be optimized (so more are optional)
+
+Important: Rescuezilla is currently most widely tested within the the official ISO image, and there are some dependencies that Rescuezilla compiles that are not yet provided by Debian/Ubuntu/Linux Mint package managers (eg. partclone-nbd/partclone-utils). Installing  from deb package will only get you Backup/Restore/Clone features, and not yet Image Explorer.
+
+### Installing
+
+1. Consider if the [pre-made ISO image](https://github.com/rescuezilla/rescuezilla/releases/latest) is more suitable for your use-case
+2. Download deb package the [releases page](https://github.com/rescuezilla/rescuezilla/releases/latest) (scroll down to the 'Assets' section)
+3. On your host environment, run `sudo apt-get update` then `sudo apt-get install gdebi`
+4. Install the deb package using eg, `sudo apt-get install ~/Downloads/rescuezilla_2.2-1_all.deb` (Rescuezilla has a lot of dependencies)
+5. Add the line 'nbd' to `/etc/modules` and reboot. **This is very important**
+6. Launch Rescuezilla using `/usr/sbin/rescuezilla`
+7. Enjoy using the Backup/Restore/Clone features (but not yet Image Explorer)
+
+### Troubleshooting.
+
+1. Rescuezilla gets stuck at "Identifying disk drives..."
+
+The issue is the 'nbd' module. Rescuezilla loads it with modprobe, but it appears to take time to fully initialize. The best solution is to simply add 'nbd' to `/etc/modules` and reboot. 
