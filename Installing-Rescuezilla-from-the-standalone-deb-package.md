@@ -12,7 +12,7 @@ Important: Rescuezilla is currently most widely tested within the the official I
 4. Install the deb package and dependencies using eg, `sudo gdebi ~/Downloads/rescuezilla_2.2-1_all.deb` (Rescuezilla has a lot of dependencies)
 5. **Add the line 'nbd' to `/etc/modules` and reboot. THIS IS VERY IMPORTANT.**
 6. Launch Rescuezilla using `/usr/sbin/rescuezilla`
-7. Enjoy using the Backup/Restore/Clone features (but not yet Image Explorer)
+7. Enjoy using the Backup/Restore/Clone features (but Image Explorer limited to VM images)
 
 ### Troubleshooting.
 
