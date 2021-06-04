@@ -10,7 +10,7 @@ Important: Rescuezilla is currently most widely tested within the the official I
 2. Download deb package the [releases page](https://github.com/rescuezilla/rescuezilla/releases/latest) (it's under the 'Assets' section right at the bottom)
 3. Open a terminal, run `sudo apt-get update` then `sudo apt-get install gdebi`
 4. Install the deb package and dependencies using eg, `sudo gdebi ~/Downloads/rescuezilla_2.2-1_all.deb` (Rescuezilla has a lot of dependencies)
-5. **Add the line 'nbd' to `/etc/modules` and reboot. THIS IS VERY IMPORTANT.**
+5. **Add the line 'nbd' to [`/etc/modules`](https://www.cyberciti.biz/faq/linux-how-to-load-a-kernel-module-automatically-at-boot-time/) and reboot. THIS IS VERY IMPORTANT.**
 6. Launch Rescuezilla using `/usr/sbin/rescuezilla`
 7. Enjoy using the Backup/Restore/Clone features (but Image Explorer limited to VM images)
 
@@ -18,4 +18,4 @@ Important: Rescuezilla is currently most widely tested within the the official I
 
 #### Rescuezilla gets stuck at "Identifying disk drives..."
 
-The issue is the 'nbd' Linux kernel module. Rescuezilla tries to loads it with modprobe, but it appears to take time to fully initialize so when the `nbd-client` command goes to use it it hangs forever. **The best solution is to simply add 'nbd' to `/etc/modules` and reboot**, just like step 5 of the instructions above has documented :)
+The issue is the 'nbd' Linux kernel module. Rescuezilla tries to loads it with modprobe, but it appears to take time to fully initialize so when the `nbd-client` command goes to use it it hangs forever. **The best solution is to simply add 'nbd' to [`/etc/modules`](https://www.cyberciti.biz/faq/linux-how-to-load-a-kernel-module-automatically-at-boot-time/) and reboot**, just like step 5 of the instructions above has documented :)
