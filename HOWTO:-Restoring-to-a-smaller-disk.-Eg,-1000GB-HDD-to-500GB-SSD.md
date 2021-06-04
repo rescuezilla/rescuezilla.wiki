@@ -14,6 +14,6 @@ If you are not familiar with GParted Partition Editor, please make sure you have
 
 ### Future development
 
-I have determined a pathway to implement the ability to [restore to partitions smaller than original (task #18)](https://github.com/rescuezilla/rescuezilla/issues/18#issuecomment-834179224), but it's a large task that won't be completed for some time. Any assistance and insight from other developers will be greatly appreciated.
+I have determined a pathway to implement the ability to [restore to partitions smaller than original (task #18)](https://github.com/rescuezilla/rescuezilla/issues/18#issuecomment-834179224), but it won't be completed for some time.
 
-Please consider becoming a [Patreon](https://www.patreon.com/join/rescuezilla) to help fund Rescuezilla's continued development!
+Consider becoming a [Patreon](https://www.patreon.com/join/rescuezilla) to help fund Rescuezilla's continued development.
