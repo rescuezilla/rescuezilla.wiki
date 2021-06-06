@@ -8,12 +8,11 @@ If you are not familiar with GParted Partition Editor, please make sure you have
 
 1. Boot Rescuezilla, close all applications and launch GParted Partition Editor
 2. [Shrink the final partition on the 1TB source disk so the total size doesn't exceed let's say 400GB](https://www.youtube.com/watch?t=88&v=ribKSCX85w4&feature=youtu.be)
-3.
-  * For cloning (direct device-to-device) mode:
-    * Use Rescuezilla to clone this newly-shrunken disk to the new drive (which will now succeed). This will overwrite all data on the destination drive.
-  * For the imaging (backup/restore) mode:
-    * Make a backup of the whole newly-shrunken disk using Rescuezilla onto your third temporary-storage drive
-    * Restore this pre-shrunken image your new hard drive (which will now succeed). This will overwrite all data on the destination drive.
+3.  * For cloning (direct device-to-device) mode:
+      * Use Rescuezilla to clone this newly-shrunken disk to the new drive (which will now succeed). This will overwrite all data on the destination drive.
+    * For the imaging (backup/restore) mode:
+      * Make a backup of the whole newly-shrunken disk using Rescuezilla onto your third temporary-storage drive
+      * Restore this pre-shrunken image your new hard drive (which will now succeed). This will overwrite all data on the destination drive.
 4. Use GParted to expand the 400GB partition on your new drive to the full 500GB
 
 ### Future development
