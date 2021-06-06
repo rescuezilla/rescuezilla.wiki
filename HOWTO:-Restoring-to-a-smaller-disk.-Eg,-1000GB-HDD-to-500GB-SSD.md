@@ -8,7 +8,9 @@ If you are not familiar with GParted Partition Editor, please make sure you have
 
 1. Boot Rescuezilla, close all applications and launch GParted Partition Editor
 2. [Shrink the final partition on the 1TB source disk so the total size doesn't exceed let's say 400GB](https://www.youtube.com/watch?t=88&v=ribKSCX85w4&feature=youtu.be)
-3.  * For cloning (direct device-to-device) mode:
+3. The next step depends on if you want cloning or imaging.
+  * Disk imaging is the process of making a backup of your computer's hard drive which is managed as files stored on an external hard drive, and 'disk cloning' is the process of making a direct copy without needing a third drive for temporary storage.
+    * For cloning (direct device-to-device) mode:
       * Use Rescuezilla to clone this newly-shrunken disk to the new drive (which will now succeed). This will overwrite all data on the destination drive.
     * For the imaging (backup/restore) mode:
       * Make a backup of the whole newly-shrunken disk using Rescuezilla onto your third temporary-storage drive
