@@ -1,6 +1,6 @@
 ### Introduction
 
-Rescuezilla does not yet automatically shrink partitions: currently the image's final partition must always completely reside within the destination disk for the restore to succeed. This means that cloning and restoring an image to a destination disk smaller than the original (when there is sufficient free space) requires a careful workaround that uses the GParted Partition Editor to shrink the final partition on the _source_ disk, before creating a new image that can be restored.
+Rescuezilla does not yet automatically shrink partitions: currently the image's final partition must always completely reside within the destination disk for the restore to succeed. This means that cloning and restoring an image to a destination disk smaller than the original (when there is sufficient free space) requires a careful workaround that uses the GParted Partition Editor to shrink the final partition on the _source_ disk.
 
 If you are not familiar with GParted Partition Editor, please make sure you have saved an unmodified Rescuezilla backup image to a third drive and be _extremely_ careful.
 
